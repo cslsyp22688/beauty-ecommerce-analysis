@@ -54,7 +54,9 @@ Python으로 데이터를 전처리하고 분석했으며, SQL로 주요 지표�
 
 최초 조회·구매 시점 비교와 제한된 관측 기간으로 인해 실제 장기 구매 전환을 완전히 측정하지 못합니다. 따라서 분석 결과를 현재 뷰티 시장 전체에 일반화할 수 없습니다.
 
+
 ## 7. Project Files
 
-- `beauty_ecommerce_analysis.ipynb` — Python 분석 및 SQL 검증
-- Power BI 대시보드 — 별도 시각화 결과물
+- [Python & SQL Analysis](beauty_ecommerce_analysis.ipynb)
+- [Power BI Dashboard (PDF)](beauty_ecommerce_dashboard.pdf)
+
